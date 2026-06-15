@@ -239,6 +239,28 @@ nav a.active {
     padding: 10px 14px;
 }
 
+.artifact-embed {
+    margin-top: 22px;
+    padding: 20px;
+    border-radius: 14px;
+    background: #fbfaf7;
+    border: 1px solid #e6dfd6;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.embed-label {
+    margin: 0 0 16px;
+    color: #555;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.artifact-embed iframe {
+    border-radius: 12px;
+    min-height: 160px;
+    border: 0;
+}
+
 .belief-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
