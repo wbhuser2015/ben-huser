@@ -59,14 +59,14 @@
     position: absolute;
     inset: 7px -5px -7px 4px;
     z-index: -1;
-    border: 1px solid #d5c8ac;
-    background: #eee4cf;
+    border: 1px solid #b9a17b;
+    background: #d9c39e;
     transform: rotate(-1deg);
 }
 
 .letter-stack::after {
     inset: 3px 2px -4px -4px;
-    background: #f5ecd9;
+    background: #e0cdab;
     transform: rotate(0.65deg);
 }
 
@@ -74,13 +74,13 @@
     position: relative;
     scroll-margin-top: 144px;
     padding: 34px clamp(24px, 6vw, 68px) 24px;
-    border: 1px solid #d5c8ac;
+    border: 1px solid #b9a17b;
     background:
-        linear-gradient(100deg, #b9955710, transparent 18%, #fff8 50%, transparent 85%, #b9955710),
-        repeating-linear-gradient(0deg, #95744305 0, #95744305 1px, transparent 1px, transparent 4px),
-        #faf3e4;
-    color: #3a3329;
-    box-shadow: 0 18px 44px #3b30251a, inset 0 0 70px #b995570c;
+        linear-gradient(100deg, #99703c18, transparent 18%, #fff2 50%, transparent 85%, #99703c18),
+        repeating-linear-gradient(0deg, #95744308 0, #95744308 1px, transparent 1px, transparent 4px),
+        #e8d8b9;
+    color: #2e251c;
+    box-shadow: 0 18px 44px #3b30251a, inset 0 0 70px #8a67301c;
 }
 
 .reflection-reader [hidden] {
@@ -114,7 +114,9 @@
     column-count: 1;
     column-gap: 40px;
     column-fill: auto;
+    font-family: Georgia, serif;
     font-size: 1.0625rem;
+    font-weight: normal;
     line-height: 1.9;
     overflow-wrap: anywhere;
     widows: 3;

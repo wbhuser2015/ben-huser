@@ -126,7 +126,6 @@
         currentPage += direction;
         updatePage(true);
         updatePlayback();
-        focusLetter();
     }
 
     async function loadJournal() {
@@ -233,5 +232,6 @@
     if (typeof ResizeObserver === "function") new ResizeObserver(scheduleMeasurement).observe(pageWindow);
     else window.addEventListener("resize", scheduleMeasurement);
     document.fonts?.ready.then(scheduleMeasurement);
+    document.fonts?.addEventListener("loadingdone", scheduleMeasurement);
     loadJournal();
 })();
