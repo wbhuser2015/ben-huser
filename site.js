@@ -7,6 +7,7 @@ const navItems = [
     { href: "communication.html", label: "Communication" },
     { href: "cultural-engagement.html", label: "Culture" },
     { href: "resources.html", label: "Resources" },
+    { href: "reflections.html", label: "Reflections" },
 ];
 
 const currentPath = window.location.pathname;

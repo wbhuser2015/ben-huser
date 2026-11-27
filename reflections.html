@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reflections on faith, life, and the things worth remembering. A journal in letters from Ben Huser.">
+    <title>Reflections | Ben Huser</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reflections.css">
+    <script src="site.js" defer></script>
+    <script src="vendor/marked.umd.js" defer></script>
+    <script src="vendor/purify.min.js" defer></script>
+    <script src="journal/content.js" defer></script>
+    <script src="reflections.js" defer></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7HV1F1VRMW"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-7HV1F1VRMW');
+    </script>
+</head>
+<body class="reflections-page">
+    <div data-site-header></div>
+
+    <main class="page-content reflections-content">
+        <section class="page-header reflections-heading" aria-labelledby="reflections-title">
+            <h1 id="reflections-title">Reflections</h1>
+            <p>On faith, life, and the things worth remembering.</p>
+        </section>
+
+        <p class="reflections-preview-note">Selected pages from my journal.</p>
+
+        <section class="reflection-reader" aria-label="Letters" aria-roledescription="carousel" data-reflection-reader>
+            <div class="reflection-load-state" data-load-state>
+                <p role="status" data-load-message>Opening the journal&hellip;</p>
+                <button type="button" data-retry-loading hidden>Try again</button>
+                <a href="journal/2024-07-01%20What%20has%20God%20been%20teaching%20me%20-%20Proofed.md" data-source-fallback hidden>Open the journal entry</a>
+            </div>
+            <div class="letter-stack" data-letter-stack>
+                <article class="reflection-letter" aria-labelledby="letter-title" data-reflection hidden>
+                    <div class="letter-meta">
+                        <time data-letter-date></time>
+                        <span data-reading-time></span>
+                    </div>
+                    <h2 id="letter-title" tabindex="-1" data-letter-title></h2>
+                    <div class="letter-page-window" data-page-window>
+                        <div class="letter-body" data-letter-body></div>
+                    </div>
+                    <nav class="letter-pagination" aria-label="Pages of this letter" data-page-controls hidden>
+                        <button type="button" data-previous-page aria-label="Previous page of this letter">Previous page</button>
+                        <span class="reflection-counter" data-page-counter></span>
+                        <button type="button" data-next-page aria-label="Next page of this letter">Next page</button>
+                    </nav>
+                    <div class="letter-footer">
+                        <button class="letter-reading-mode" type="button" data-reading-mode aria-pressed="false">Read as one letter</button>
+                        <span class="letter-flourish" aria-hidden="true">B.H.</span>
+                    </div>
+                </article>
+            </div>
+
+            <div class="reflection-controls" data-reflection-controls hidden>
+                <div class="reflection-navigation" role="group" aria-label="Browse letters" data-entry-controls>
+                    <button type="button" data-previous-letter aria-label="Previous letter">Previous</button>
+                    <span class="reflection-counter" data-letter-counter></span>
+                    <button type="button" data-next-letter aria-label="Next letter">Next</button>
+                </div>
+                <button type="button" data-toggle-rotation aria-pressed="false" aria-label="Pause automatic letter rotation">Pause</button>
+                <p class="reflection-timing" data-rotation-status></p>
+                <div class="reflection-progress" data-progress-track aria-hidden="true"><span data-rotation-progress></span></div>
+            </div>
+            <p class="visually-hidden" role="status" aria-atomic="true" data-letter-announcement></p>
+        </section>
+
+        <noscript><p class="reflections-preview-note">Enable JavaScript to read the journal here, or <a href="journal/2024-07-01%20What%20has%20God%20been%20teaching%20me%20-%20Proofed.md">open the journal entry</a>.</p></noscript>
+    </main>
+</body>
+</html>

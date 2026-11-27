@@ -1,0 +1,15 @@
+I just don't know
+
+I feel like I don't know what to do. No, I don't have some big choice - I am not deciding between jobs or girls, or anything big like that. I feel like I don't know what to do with my relationship with God. I feel very adrift and like I just can't seem to really get close to him. Is it because of my sin? probably. but I keep thinking that if God would draw near to me, my sin would diminish. But I guess that is not what James says. in fact, it seems the opposite. fair. I will try this. I want to be close to him. I want to draw near to God and he draw near to me. I want to be back in fellowship with him, without bar. however, I do feel sad and lonely and I feel in some ways he is leaving me out to dry. It doesn't seem like he really cares about me being lonely. It doesn't seem like he really cares. and I think that is perhaps why he stands off. Because he is angry that I don't think he cares. But I am angry because it seems like he doesn't care. how could he care and do what he has done to me? perhaps, I could conceive of a world where all this pain is a forging that is being used for good. But man it's really hard to see and trust that that is actually what is happening here, and he isn't just letting me suffer and be wounded needlessly. Meera seems to have been ripped needlessly. This pain, this isolation, this darkness, this hole in my heart - did I have to have this, really? and even now, why so long after? why still let me struggle so. He could let me meet the right girl easily. yet, it feels that he just doesn't care. Lord, do you not care that I am drowning? Do you not care that I am thirsty, and wandering in the desert thirsty for a drink of water? I need companionship - more than most men I think. My soul is eating itself into a spiral and I feel that unless I can have something to help stabilize me, to make me feel loved, I will soon be driven mad. (Ben, is that a healthy mindset? is that weight a girl can hold for you?) but, what is the alternative? trust the lord in my loneliness? let him provide peace and joy in the midst of any circumstance life throws at me? HOW? Please tell me how. Lord, I am trying to do this so much and I just can't figure it out. Lord I want to know what gives me peace when I feel such a deep disconnection from myself, from friends, from the love of my life, and from the God of the universe. I understand what drove Saul to Endor. To have no one to consult on the deepest things in life - how I wouldn't so run to a medium to feel the love of Meera again, even if so fleeting. In fact I have ran to many sins that I had once put out in order to feel just a brief bit of connection. How does one find a hope outside of that? How does Saul move away from Endor?
+
+1.  He should repent
+
+2.  He should seek the king
+
+3. He should humble himself before the king (give up kingdom, confess wrongs, admit divine favor)
+
+4. He should trust in God's plan for the kingdom
+
+5. He should befriend the king and let him rule
+
+6. He should aid the king in his rule and serve at his command

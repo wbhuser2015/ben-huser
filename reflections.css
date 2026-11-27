@@ -1,0 +1,432 @@
+/* The letter treatment is scoped to Reflections; shared portfolio styles live in style.css. */
+.reflections-page {
+    background:
+        radial-gradient(ellipse at 50% 24%, #e7e1d5 0, transparent 65%),
+        #f5f3ef;
+}
+
+.reflections-content {
+    max-width: 1000px;
+    margin-top: 142px;
+    padding-bottom: 12px;
+}
+
+.reflections-heading {
+    margin-bottom: 22px;
+}
+
+.reflections-heading .reflections-eyebrow {
+    margin-bottom: 12px;
+    color: #6b5a3d;
+    font-size: 0.875rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.reflections-heading h1 {
+    font-size: clamp(2.75rem, 6vw, 4rem);
+    font-weight: normal;
+}
+
+.reflections-heading > p:last-child {
+    font-style: italic;
+}
+
+.reflections-preview-note {
+    max-width: 680px;
+    margin: 0 auto 36px;
+    color: #655f54;
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    text-align: center;
+    text-wrap: balance;
+}
+
+.reflection-reader {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.letter-stack {
+    position: relative;
+    isolation: isolate;
+    margin: 0 9px;
+}
+
+.letter-stack::before,
+.letter-stack::after {
+    content: "";
+    position: absolute;
+    inset: 7px -5px -7px 4px;
+    z-index: -1;
+    border: 1px solid #d5c8ac;
+    background: #eee4cf;
+    transform: rotate(-1deg);
+}
+
+.letter-stack::after {
+    inset: 3px 2px -4px -4px;
+    background: #f5ecd9;
+    transform: rotate(0.65deg);
+}
+
+.reflection-letter {
+    position: relative;
+    scroll-margin-top: 144px;
+    padding: 34px clamp(24px, 6vw, 68px) 24px;
+    border: 1px solid #d5c8ac;
+    background:
+        linear-gradient(100deg, #b9955710, transparent 18%, #fff8 50%, transparent 85%, #b9955710),
+        repeating-linear-gradient(0deg, #95744305 0, #95744305 1px, transparent 1px, transparent 4px),
+        #faf3e4;
+    color: #3a3329;
+    box-shadow: 0 18px 44px #3b30251a, inset 0 0 70px #b995570c;
+}
+
+.reflection-reader [hidden] {
+    display: none;
+}
+
+.letter-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 16px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #d5c8ac;
+    color: #6b5a3d;
+    font-size: 0.875rem;
+    letter-spacing: 0.06em;
+}
+
+.reflection-letter h2 {
+    margin: 27px 0 22px;
+    color: #2b3d46;
+    font-size: clamp(1.8rem, 4vw, 2.25rem);
+    font-weight: normal;
+    font-style: italic;
+    line-height: 1.25;
+    text-wrap: balance;
+}
+
+.letter-body {
+    height: clamp(24rem, 58svh, 34rem);
+    column-count: 1;
+    column-gap: 40px;
+    column-fill: auto;
+    font-size: 1.0625rem;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+    widows: 3;
+    orphans: 3;
+}
+
+.letter-page-window {
+    overflow: hidden;
+}
+
+.letter-body p {
+    margin-bottom: 18px;
+}
+
+.letter-body > :first-child {
+    margin-top: 0;
+}
+
+.letter-body > :last-child {
+    margin-bottom: 0;
+}
+
+.letter-body :is(h1, h2, h3, h4, h5, h6) {
+    margin: 22px 0 14px;
+    color: #2b3d46;
+    font-size: 1.25rem;
+    font-weight: bold;
+    font-style: normal;
+    line-height: 1.5;
+    break-after: avoid;
+}
+
+.letter-body :is(ul, ol) {
+    margin: 0 0 18px;
+    padding-left: 1.5em;
+}
+
+.letter-body li {
+    padding-left: 0.25em;
+    margin-bottom: 8px;
+}
+
+.letter-body blockquote {
+    margin: 18px 0;
+    padding-left: 18px;
+    border-left: 2px solid #b9ac94;
+    font-style: italic;
+}
+
+.letter-body :is(pre, code) {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.letter-body table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin-bottom: 18px;
+}
+
+.letter-body :is(th, td) {
+    padding: 6px;
+    border: 1px solid #d5c8ac;
+    font-size: 1rem;
+}
+
+.letter-body hr {
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px solid #d5c8ac;
+}
+
+.is-continuous .letter-body {
+    height: auto;
+    column-count: auto;
+}
+
+.letter-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.letter-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    padding-top: 14px;
+    border-top: 1px solid #d5c8ac;
+    color: #6b5a3d;
+    font-size: 0.875rem;
+    font-style: italic;
+}
+
+.letter-flourish {
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+}
+
+.reflection-controls {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 14px 20px;
+    margin: 32px 9px 0;
+}
+
+.reflection-navigation {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.reflection-controls button,
+.letter-pagination button,
+.letter-reading-mode,
+.reflection-load-state button {
+    min-height: 44px;
+    padding: 9px 15px;
+    border: 1px solid #b9ac94;
+    border-radius: 3px;
+    background: transparent;
+    color: #34454d;
+    font: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 160ms ease;
+}
+
+.reflection-controls button:hover,
+.letter-pagination button:hover:not(:disabled),
+.letter-reading-mode:hover,
+.reflection-load-state button:hover {
+    background: #e7dfd0;
+}
+
+.reflection-controls button:focus-visible,
+.letter-pagination button:focus-visible,
+.letter-reading-mode:focus-visible,
+.reflection-load-state button:focus-visible {
+    outline: 2px solid #003366;
+    outline-offset: 4px;
+}
+
+.reflection-counter {
+    min-width: 3ch;
+    color: #655f54;
+    font-size: 0.9375rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.letter-pagination button:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+.letter-reading-mode {
+    padding: 4px 0;
+    border: 0;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.reflection-load-state {
+    padding: 24px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.reflection-load-state :is(button, a) {
+    display: inline-block;
+    margin: 16px 8px 0;
+}
+
+.reflection-timing {
+    color: #655f54;
+    font-size: 0.875rem;
+}
+
+.reflection-progress {
+    height: 2px;
+    background: #d8cfbf;
+}
+
+.reflection-progress span {
+    display: block;
+    height: 100%;
+    background: #8a754e;
+    transform: scaleX(0);
+    transform-origin: left;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 1100px) and (min-width: 801px) {
+    .reflections-content {
+        margin-top: 172px;
+    }
+
+    .reflection-letter {
+        scroll-margin-top: 172px;
+    }
+}
+
+@media (max-width: 800px) {
+    .reflections-content {
+        margin-top: 38px;
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .reflections-preview-note {
+        margin-bottom: 26px;
+    }
+
+    .reflection-letter {
+        scroll-margin-top: 24px;
+    }
+}
+
+@media (max-width: 420px) {
+    .reflection-letter {
+        padding: 24px 22px 20px;
+    }
+
+    .reflection-navigation {
+        gap: 10px;
+    }
+
+    .reflection-controls {
+        gap: 14px 10px;
+    }
+
+    .reflection-controls button {
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+
+    .letter-pagination {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .letter-pagination button {
+        padding-right: 10px;
+        padding-left: 10px;
+        font-size: 0.9375rem;
+    }
+
+    .letter-pagination .reflection-counter {
+        order: -1;
+        flex-basis: 100%;
+        text-align: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reflection-controls button,
+    .letter-pagination button,
+    .letter-reading-mode {
+        transition: none;
+    }
+}
+
+@media print {
+    header,
+    .reflections-heading,
+    .reflections-preview-note,
+    .reflection-controls,
+    .letter-pagination,
+    .letter-reading-mode,
+    .letter-stack::before,
+    .letter-stack::after {
+        display: none;
+    }
+
+    .reflections-content {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .reflection-letter {
+        border: 0;
+        padding: 0;
+        background: white;
+        box-shadow: none;
+    }
+
+    .letter-page-window {
+        overflow: visible;
+    }
+
+    .letter-body {
+        height: auto;
+        column-count: auto;
+        transform: none !important;
+    }
+}
